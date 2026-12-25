@@ -1,0 +1,13 @@
+/build/
+/out/
+/.cache/
+/.idea/
+/.vs/
+*.user
+*.suo
+*.log
+*.vcd
+*.fst
+.env
+.env.*
+!.env.example
